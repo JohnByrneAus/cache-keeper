@@ -1,0 +1,11 @@
+{
+  "name": "cache-keeper",
+  "version": "0.1.0",
+  "description": "Shows whether the prompt cache is warm and how long until it goes cold, keeps it warm while idle, and delegates light work to cheaper-model subagents.",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "author": {
+    "name": "johnbyrneaus"
+  },
+  "repository": "https://github.com/JohnByrneAus/cache-keeper"
+}

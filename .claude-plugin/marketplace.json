@@ -1,0 +1,13 @@
+{
+  "name": "cache-keeper",
+  "owner": {
+    "name": "johnbyrneaus"
+  },
+  "plugins": [
+    {
+      "name": "cache-keeper",
+      "source": "./"
+    }
+  ],
+  "description": "Prompt cache keeper mod for Claude Code"
+}
